@@ -8,3 +8,11 @@ target/
 !mvnw
 !mvnw.cmd
 HELP.md
+.DS_Store
+._*
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+node_modules/
