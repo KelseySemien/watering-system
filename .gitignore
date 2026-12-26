@@ -7,4 +7,11 @@ target/
 .mvn/wrapper/maven-wrapper.properties
 !mvnw
 !mvnw.cmd
-HELP.md
+HELP.md.DS_Store
+._*
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+node_modules/
